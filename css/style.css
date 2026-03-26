@@ -1,0 +1,68 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100vh;
+}
+
+.core{
+    background: url(../imagenes/PROCESADOR.png);
+    background-size: 100% 100%;
+    padding: 20px;
+}
+
+body, main, .core {
+    height: 100%;
+}
+
+h1{
+    color: white;
+    padding: 20px;
+    font-size: 3.5rem;
+}
+
+.nom{
+    color: aqua;
+    font-size: 3.5rem;
+}
+
+.aqua{
+    border-color: lightskyblue;
+    background-color: rgba(116, 111, 111, 0.445);
+    box-shadow: 0 0 15 rgba(116, 111, 111);
+    width: 23%;
+    border-radius: 10px;
+    color: aqua;
+    margin: 9px;
+}
+
+.letras{
+    color: grey;
+    padding: 20px;
+}
+
+.alto{
+    border: none;
+    text-decoration: none;
+    background-color: aqua;
+    color: black;
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+}
+
+.esc{
+    border: 2px solid white;
+    text-decoration: none;
+    background-color: rgba(116, 111, 111, 0);
+    color: aqua;
+    border-radius: 10px;
+    margin: 20px;
+    width: 150px;
+    height: 50px;
+}
